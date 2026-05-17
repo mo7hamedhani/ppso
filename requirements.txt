@@ -1,0 +1,7 @@
+python-telegram-bot
+requests
+matplotlib
+numpy
+feedparser
+beautifulsoup4
+python-dotenv
